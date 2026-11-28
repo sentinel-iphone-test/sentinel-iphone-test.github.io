@@ -1,0 +1,28 @@
+{
+  "schema": "m6-assets/2",
+  "generation": "6f22a23850132ece8af3d136c9f0572a",
+  "assetsDigest": "f021ba34c3e052f800ed690275ba0b07f8fabafee7cfa5e4b71de8292a21f6e2",
+  "workerSha256": "dbefec2d469d6bc22ecc25d2c9b33a13ca352cdf2a176c6ad7f3cf5500fd47ec",
+  "files": [
+    {
+      "path": "assets/main-BmqUcmV6.css",
+      "sha256": "fdc9cd2f57c0e31813c41fd6444b35ec4e4925e6bd1429d7e92f6e37ec64d4d4"
+    },
+    {
+      "path": "assets/main-vTem5gqM.js",
+      "sha256": "ce4fb8b8e03945059c6cf15d974a60c88370bda5ebe60459254c2f9b5f995057"
+    },
+    {
+      "path": "icon.svg",
+      "sha256": "06777c0bcebbb016b8b164d32a8ddfbc36962fa721302f003537cda19191cc0e"
+    },
+    {
+      "path": "index.html",
+      "sha256": "8fcd6e3e7a49723db8c017126a9b47687367dc25b66dd8f311536626d939810a"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sha256": "fdd90f9389f794df8f0f78640dddb55069836aea2fbf964a8833297db2fb79b5"
+    }
+  ]
+}

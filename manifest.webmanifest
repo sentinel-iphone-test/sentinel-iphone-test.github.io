@@ -1,0 +1,10 @@
+{
+  "name": "Sentinel (fictional town simulation)",
+  "short_name": "Sentinel",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f7",
+  "theme_color": "#1d3f6e",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
